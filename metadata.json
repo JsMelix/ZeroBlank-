@@ -1,0 +1,6 @@
+{
+  "name": "Zeroblanqueo Pitch Deck",
+  "description": "Presentación interactiva y elegante de Zeroblanqueo con temática consistente de color amarillo de alto impacto.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
