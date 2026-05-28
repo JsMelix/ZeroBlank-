@@ -332,7 +332,7 @@ export default function App() {
         </div>
 
         {/* TOP STATUS (Shows current presentation stage) */}
-        <div className="text-xs bg-[#211b02] text-white px-3.5 py-1.5 rounded-full font-mono flex items-center gap-2 border border-[#211b02]/10">
+        <div className="text-xs bg-[#211b02] text-white px-3.5 py-1.5 rounded-full font-mono hidden md:flex items-center gap-2 border border-[#211b02]/10">
           <span className="w-2 h-2 rounded-full bg-yellow-400 animate-pulse" />
           <span className="text-[10px] tracking-widest uppercase font-bold text-yellow-300">Tema: Pitch Stellar</span>
           <span className="text-[#999] font-normal">|</span>
@@ -450,20 +450,20 @@ export default function App() {
       </AnimatePresence>
 
       {/* PRESENTATION MAIN SLIDE VIEWPORT */}
-      <main className="flex-1 flex items-center justify-center p-4 md:p-8 relative">
-        <div className="w-full max-w-6xl aspect-[16/9] min-h-[480px] bg-[#F6DC12] rounded-3xl p-6 md:p-12 border-4 border-[#211b02] shadow-[8px_8px_0px_0px_rgba(33,27,2,1)] flex flex-col justify-between relative overflow-hidden">
+      <main className="flex-1 flex items-center justify-center p-2 sm:p-4 md:p-8 relative min-h-0 w-full">
+        <div className="w-full max-w-6xl h-auto min-h-[500px] md:min-h-[550px] md:aspect-[16/9] bg-[#F6DC12] rounded-2xl md:rounded-3xl p-4 sm:p-8 md:p-12 border-4 border-[#211b02] shadow-[4px_4px_0px_rgba(33,27,2,1)] md:shadow-[8px_8px_0px_0px_rgba(33,27,2,1)] flex flex-col justify-between relative overflow-y-auto md:overflow-hidden select-text">
           
-          {/* Stellar logos in all four corners without background fill */}
-          <div className="absolute top-5 left-5 text-[#211b02] opacity-65 select-none pointer-events-none z-10 transition-opacity">
+          {/* Stellar logos in all four corners without background fill - hidden on small mobile to avoid overlaying content */}
+          <div className="absolute top-5 left-5 text-[#211b02] opacity-20 md:opacity-65 select-none pointer-events-none z-10 transition-opacity hidden sm:block">
             <StellarLogo className="w-10 h-10 md:w-16 h-16" />
           </div>
-          <div className="absolute top-5 right-5 text-[#211b02] opacity-65 select-none pointer-events-none z-10 transition-opacity">
+          <div className="absolute top-5 right-5 text-[#211b02] opacity-20 md:opacity-65 select-none pointer-events-none z-10 transition-opacity hidden sm:block">
             <StellarLogo className="w-10 h-10 md:w-16 h-16" />
           </div>
-          <div className="absolute bottom-5 left-5 text-[#211b02] opacity-65 select-none pointer-events-none z-10 transition-opacity">
+          <div className="absolute bottom-5 left-4 md:left-5 text-[#211b02] opacity-20 md:opacity-65 select-none pointer-events-none z-10 transition-opacity hidden sm:block">
             <StellarLogo className="w-10 h-10 md:w-16 h-16" />
           </div>
-          <div className="absolute bottom-5 right-5 text-[#211b02] opacity-65 select-none pointer-events-none z-10 transition-opacity">
+          <div className="absolute bottom-5 right-4 md:right-5 text-[#211b02] opacity-20 md:opacity-65 select-none pointer-events-none z-10 transition-opacity hidden sm:block">
             <StellarLogo className="w-10 h-10 md:w-16 h-16" />
           </div>
 
@@ -1272,7 +1272,7 @@ export default function App() {
           <div className="border-t border-[#211b02]/15 pt-4 mt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs">
             
             {/* Action key guides */}
-            <div className="text-[10px] font-mono text-[#524504] uppercase flex items-center gap-2">
+            <div className="text-[10px] font-mono text-[#524504] uppercase hidden md:flex items-center gap-2">
               <span className="bg-[#211b02]/10 border border-[#211b02]/25 px-1.5 py-0.5 rounded font-bold">←</span>
               <span className="bg-[#211b02]/10 border border-[#211b02]/25 px-1.5 py-0.5 rounded font-bold">→</span>
               <span>Usa flechas para navegar</span>
